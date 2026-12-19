@@ -89,6 +89,8 @@ I contribute through feature implementation, bug fixes, testing, documentation, 
 
 ### Selected merged pull requests
 
+- [Vizify — Playwright E2E smoke coverage for Resume Studio](https://github.com/vizify-dev/vizify-dev/pull/149) — added browser smoke tests for editor loading, live resume preview updates, and theme switching.
+- [Vizify — CSV serializer test contribution](https://github.com/vizify-dev/vizify-dev/pull/148) — contribution integrated by maintainers into the repository through [PR #151](https://github.com/vizify-dev/vizify-dev/pull/151).
 - [Lumen Browser — normalize URL schemes case-insensitively](https://github.com/opencodeiiita/lumen-browser/pull/49)
 - [CampusQuest — contributor onboarding](https://github.com/opencodeiiita/CampusQuest/pull/87)
 - [DisasterLens — FloodMapper contribution](https://github.com/opencodeiiita/DisasterLens/pull/42)
