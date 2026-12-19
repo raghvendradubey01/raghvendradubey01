@@ -23,6 +23,13 @@ I build practical web applications, AI-powered tools, and automation workflows �
 - 🏗️ Interested in SaaS products, developer tools, AI applications, and scalable software.
 - 🤝 Open to internships, hackathons, open-source collaboration, and interesting projects.
 
+## 🎯 Current Focus
+
+- Preparing for **GSoC 2027** by exploring established open-source organizations, understanding contribution guidelines, and working on well-scoped issues.
+- Building practical **Agentic AI and full-stack applications**, with an emphasis on useful features and reliable MVPs.
+- Strengthening software engineering fundamentals through **testing, debugging, documentation, and code reviews**.
+- Improving problem-solving skills with **Java and DSA** while continuing to build with Python and JavaScript.
+
 ## 🧰 Technologies & Skills
 
 **Programming languages**
