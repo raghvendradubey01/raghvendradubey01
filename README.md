@@ -89,16 +89,16 @@ I contribute through feature implementation, bug fixes, testing, documentation, 
 
 ### Selected merged pull requests
 
-- [Vizify — Playwright E2E smoke coverage for Resume Studio](https://github.com/vizify-dev/vizify-dev/pull/149) — added browser smoke tests for editor loading, live resume preview updates, and theme switching.
-- [Vizify — CSV serializer test contribution](https://github.com/vizify-dev/vizify-dev/pull/148) — contribution integrated by maintainers into the repository through [PR #151](https://github.com/vizify-dev/vizify-dev/pull/151).
-- [Lumen Browser — normalize URL schemes case-insensitively](https://github.com/opencodeiiita/lumen-browser/pull/49)
-- [CampusQuest — contributor onboarding](https://github.com/opencodeiiita/CampusQuest/pull/87)
-- [DisasterLens — FloodMapper contribution](https://github.com/opencodeiiita/DisasterLens/pull/42)
-- [RAGUnderPressure — NCERT Biology dataset exploration](https://github.com/opencodeiiita/RAGUnderPressure/pull/59)
-- [RAGUnderPressure — onboarding report](https://github.com/opencodeiiita/RAGUnderPressure/pull/26)
-- [RUBBLE-X — Rescue Operations module](https://github.com/alwaysalearner1234/rubble-x-qnx/pull/14)
-- [QPulse — bounded receiver, packet fuzzer, and QNX transport tests](https://github.com/Sumit884-byte/QPulse/pull/9)
-- [QPulse — Engineering 2 cleanup](https://github.com/Sumit884-byte/QPulse/pull/17)
+- [Vizify #149 — Playwright E2E smoke coverage for Resume Studio](https://github.com/vizify-dev/vizify-dev/pull/149) — added browser smoke tests for editor loading, live resume preview updates, and theme switching.
+- [RAGUnderPressure #109 — PDF text-cleanup submission](https://github.com/opencodeiiita/RAGUnderPressure/pull/109) — implemented conservative cleanup for visual line wraps, split hyphenated words, and adjacent duplicate lines while preserving passage provenance; 10 unit tests passed.
+- [Lumen Browser #49 — normalize URL schemes case-insensitively](https://github.com/opencodeiiita/lumen-browser/pull/49)
+- [CampusQuest #87 — contributor onboarding](https://github.com/opencodeiiita/CampusQuest/pull/87)
+- [DisasterLens #42 — FloodMapper contribution](https://github.com/opencodeiiita/DisasterLens/pull/42)
+- [RAGUnderPressure #59 — NCERT Biology dataset exploration](https://github.com/opencodeiiita/RAGUnderPressure/pull/59)
+- [RAGUnderPressure #26 — onboarding report](https://github.com/opencodeiiita/RAGUnderPressure/pull/26)
+- [RUBBLE-X #14 — Rescue Operations module](https://github.com/alwaysalearner1234/rubble-x-qnx/pull/14)
+- [QPulse #17 — Engineering 2 cleanup](https://github.com/Sumit884-byte/QPulse/pull/17)
+- [QPulse #9 — QNX transport tests and packet fuzzer](https://github.com/Sumit884-byte/QPulse/pull/9)
 
 [Explore all my pull requests](https://github.com/pulls?q=is%3Apr+author%3Araghvendradubey01)
 
@@ -139,7 +139,7 @@ Agentic AI · Generative AI · Machine Learning · Full-Stack Engineering · Saa
 ## 🤝 Let's Connect
 
 - **GitHub:** [@raghvendradubey01](https://github.com/raghvendradubey01)
-- **LinkedIn:** [Raghvendra Dubey](https://linkedin.com/in/raghvendradubey-a08436380)
+- **LinkedIn:** [Raghvendra Dubey](https://linkedin.com/in/raghvendra-dubey-a08436380)
 - **Devpost:** [Raghvendra Dubey](https://devpost.com/raghvendradubey7439)
 
 <div align="center">
