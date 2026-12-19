@@ -1,6 +1,6 @@
 # Open Source Contributions — Raghvendra Dubey
 
-I contribute to community-driven projects through bug fixes, feature development, testing, documentation, and engineering tasks.
+I contribute to community-driven projects through bug fixes, feature development, testing, documentation, and engineering tasks. I focus on understanding the existing codebase, following maintainer guidelines, avoiding duplicate work, and validating changes before opening pull requests.
 
 ## Merged Pull Requests
 
@@ -14,3 +14,38 @@ I contribute to community-driven projects through bug fixes, feature development
 8. [QPulse #9](https://github.com/Sumit884-byte/QPulse/pull/9) — QNX transport tests and packet fuzzer.
 
 All listed PRs are merged contributions to repositories outside my own GitHub repositories.
+
+## Current Open-Source Focus
+
+- Preparing for **Google Summer of Code 2027 (GSoC)** by exploring established open-source organizations and their contribution processes.
+- Investigating project architecture, maintainer expectations, existing issues, and related pull requests before starting implementation.
+- Looking for meaningful work across **AI/ML, Agentic AI, and Web Development**.
+- Improving engineering practices through focused changes, tests, clear documentation, and constructive review feedback.
+
+## Contribution Workflow
+
+1. Read the repository README, contribution guidelines, code of conduct, and development setup.
+2. Inspect the issue discussion, related pull requests, and existing implementation to avoid duplicate work.
+3. Confirm the proposed approach with maintainers when the scope or ownership is unclear.
+4. Implement a focused change that follows the project's conventions.
+5. Run relevant tests, linting, type checks, and builds where applicable.
+6. Submit a clear pull request with context, testing details, and issue references.
+7. Respond to review feedback and keep the contribution aligned with maintainer direction.
+
+## Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- Agentic AI and LLM-powered applications
+- Full-Stack and Web Development
+- Developer Tools and Automation
+- Python, JavaScript/TypeScript, and Java
+
+## Profiles
+
+- **GitHub:** [@raghvendradubey01](https://github.com/raghvendradubey01)
+- **All pull requests:** [View my PRs](https://github.com/pulls?q=is%3Apr+author%3Araghvendradubey01)
+- **Profile README:** [View my GitHub profile](https://github.com/raghvendradubey01/raghvendradubey01)
+
+---
+
+I aim to make contributions that are useful to maintainers and the wider community—not just increase the number of pull requests.
