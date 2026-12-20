@@ -90,6 +90,7 @@ I contribute through feature implementation, bug fixes, testing, documentation, 
 ### Selected merged pull requests
 
 - [Vizify #149 — Playwright E2E smoke coverage for Resume Studio](https://github.com/vizify-dev/vizify-dev/pull/149) — added browser smoke tests for editor loading, live resume preview updates, and theme switching.
+- [Nitpick #36 — GitHub workflow path and identifier casing](https://github.com/NitpickCode/Nitpick/pull/36) — corrected the workflow file path casing and standardized GitHub Actions token and bot identifiers.
 - [RAGUnderPressure #109 — PDF text-cleanup submission](https://github.com/opencodeiiita/RAGUnderPressure/pull/109) — implemented conservative cleanup for visual line wraps, split hyphenated words, and adjacent duplicate lines while preserving passage provenance; 10 unit tests passed.
 - [Lumen Browser #49 — normalize URL schemes case-insensitively](https://github.com/opencodeiiita/lumen-browser/pull/49)
 - [CampusQuest #87 — contributor onboarding](https://github.com/opencodeiiita/CampusQuest/pull/87)
